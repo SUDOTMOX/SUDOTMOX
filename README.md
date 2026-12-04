@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/banner.png" alt="Sauhan's Profile Banner" width="100%" />
+  <img src="./assets/banner-coding.png" alt="Sauhan's Profile Banner" width="100%" />
 </div>
 
 <br/>
@@ -14,31 +14,37 @@
   <a href="https://www.linkedin.com/in/sauhan-ferreira-melo" target="_blank">
     <img src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
+  <img src="https://komarev.com/ghpvc/?username=SUDOTMOX&label=PROFILE%20VIEWS&color=000000&style=for-the-badge" alt="Profile Views" />
+</div>
+
+<br/>
+
+<div align="left">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=E6EDF3&background=00000000&vCenter=true&width=600&lines=Software+Engineering+Student+%40+UnB+(FGA%2FFCTE);Backend+Development+%7C+AI+%7C+Cloud+%7C+Automation;Building+real-world+solutions+with+clean+code;Open+to+Software+Engineering+Internships" alt="Typing SVG" />
 </div>
 
 ---
 
-### 🧍 Sobre mim
+### About Me
 
-- 👋 Olá! Eu sou **Sauhan Ferreira Melo**
-- 🎓 Estudante de **Engenharia de Software** na **Universidade de Brasília (UnB — FGA/FCTE)**, atualmente no 5º semestre (previsão de conclusão: fev/2029)
-- 💻 Foco em **desenvolvimento backend**, **inteligência artificial**, **banco de dados**, **computação em nuvem**, **automação de processos** e **arquitetura de sistemas**
-- 🚀 Experiência em projetos acadêmicos de ponta a ponta (requisitos, prototipação, implementação, testes e documentação), com destaque para o **Dito e Feito** (Python, React, PostgreSQL e APIs para análise de coerência entre discursos e votações parlamentares)
-- 🎯 Em busca de uma oportunidade de **estágio em TI ou desenvolvimento de software** para aplicar meus conhecimentos em desafios reais
+- **Sauhan Ferreira Melo** — Software Engineering student at the **University of Brasília (UnB — FGA/FCTE)**, currently in the 5th semester (expected graduation: Feb 2029).
+- Focused on **backend development**, **artificial intelligence**, **databases**, **cloud computing**, **process automation**, and **systems architecture**.
+- Hands-on experience across the full software development lifecycle (requirements, prototyping, implementation, integration, testing, and documentation), including **Dito e Feito** — a project built with Python, React, PostgreSQL, and APIs to analyze coherence between parliamentary speeches and votes.
+- Seeking a **Software Engineering / IT internship** to apply academic knowledge to real-world challenges and grow alongside experienced engineers.
 
 ---
 
-### 🧰 Tecnologias e Linguagens
+### Technologies & Languages
 
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,java,c,js,react,html,css,postgres,git,github" alt="Tecnologias e Linguagens" />
+    <img src="https://skillicons.dev/icons?i=py,java,c,js,react,html,css,postgres,git,github" alt="Technologies and Languages" />
   </a>
 </p>
 
 ---
 
-### 🐍 Contribuições
+### Contributions
 
 <div align="center">
   <picture>
@@ -50,8 +56,22 @@
 
 ---
 
-### 📊 Minhas Estatísticas do GitHub
+### GitHub Streak & Activity
 
 <div align="left">
-  <img src="https://raw.githubusercontent.com/SUDOTMOX/SUDOTMOX/main/github-metrics.svg" alt="Estatísticas do GitHub" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=SUDOTMOX&theme=dark&hide_border=true&background=0D1117&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF" alt="GitHub Streak" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SUDOTMOX&bg_color=0D1117&color=E6EDF3&line=FFFFFF&point=FFFFFF&area=true&hide_border=true" alt="Activity Graph" />
+</div>
+
+---
+
+### GitHub Metrics
+
+<div align="left">
+  <img src="https://raw.githubusercontent.com/SUDOTMOX/SUDOTMOX/main/github-metrics.svg" alt="GitHub Metrics" />
 </div>
