@@ -29,8 +29,16 @@
 
 <div align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,java,c,js,react,html,css,postgres,git,github&theme=dark" alt="Technologies and Languages" />
+    <img src="https://skillicons.dev/icons?i=py,java,c,ts,js,nextjs,react,tailwind,html,css,fastapi,postgres,git,github&perline=7&theme=dark" alt="Technologies and Languages" />
   </a>
+</div>
+
+<div align="center">
+  <img src="https://img.shields.io/badge/RAG_%26_LLMs-09090F?style=for-the-badge&logo=openai&logoColor=67E8F9" alt="RAG and LLMs" />
+  <img src="https://img.shields.io/badge/MEDIAPIPE_VISION-09090F?style=for-the-badge&logo=google&logoColor=A78BFA" alt="MediaPipe Vision" />
+  <img src="https://img.shields.io/badge/PYDANTIC-09090F?style=for-the-badge&logo=pydantic&logoColor=67E8F9" alt="Pydantic" />
+  <img src="https://img.shields.io/badge/CHROMADB_%2F_QDRANT-09090F?style=for-the-badge&logo=databricks&logoColor=A78BFA" alt="ChromaDB and Qdrant" />
+  <img src="https://img.shields.io/badge/SENTENCE_TRANSFORMERS-09090F?style=for-the-badge&logo=huggingface&logoColor=67E8F9" alt="Sentence Transformers" />
 </div>
 
 <div align="center">

@@ -71,10 +71,10 @@
   <!-- Bullet 3 -->
   <text x="30" y="206" class="bullet">&gt;</text>
   <text x="50" y="206" class="body">
-    Full-lifecycle experience (requirements, prototyping, code, tests &amp; docs), highlighted by
-    <tspan class="accent-p">Dito e Feito</tspan>
+    Key projects: <tspan class="accent-p">MedFact</tspan> (ML, RAG &amp; LLMs for health fact-checking),
+    <tspan class="accent">Dito e Feito</tspan> (Python, React &amp; PostgreSQL),
   </text>
-  <text x="50" y="226" class="body">(Python, React, PostgreSQL &amp; APIs analyzing coherence between parliamentary speeches and votes).</text>
+  <text x="50" y="226" class="body">and real-time <tspan class="accent-p">Computer Vision + Hybrid RAG</tspan> systems (Next.js, TypeScript, MediaPipe, FastAPI &amp; Vector DBs).</text>
 
   <!-- Bullet 4 -->
   <text x="30" y="258" class="bullet">&gt;</text>
