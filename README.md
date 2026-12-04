@@ -24,7 +24,13 @@
 </div>
 
 <div align="center">
-  <img src="./assets/tech-card.svg" alt="Technologies and Languages" width="100%" />
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=16&duration=1&pause=99999&color=C4B5FD&background=09090FFF&center=true&vCenter=true&width=850&height=42&lines=TECHNOLOGIES+%26+LANGUAGES" alt="Technologies and Languages" />
+</div>
+
+<div align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=py,java,c,js,react,html,css,postgres,git,github&theme=dark" alt="Technologies and Languages" />
+  </a>
 </div>
 
 <div align="center">
@@ -40,21 +46,10 @@
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=16&duration=1&pause=99999&color=C4B5FD&background=09090FFF&center=true&vCenter=true&width=850&height=42&lines=GITHUB+STREAK+%26+ACTIVITY" alt="GitHub Streak and Activity" />
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=16&duration=1&pause=99999&color=C4B5FD&background=09090FFF&center=true&vCenter=true&width=850&height=42&lines=GITHUB+STATS+%26+STREAK" alt="GitHub Stats and Streak" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=SUDOTMOX&theme=dark&hide_border=true&background=09090F&ring=8B5CF6&fire=67E8F9&currStreakLabel=C4B5FD" alt="GitHub Streak" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SUDOTMOX&bg_color=09090F&color=C4B5FD&line=8B5CF6&point=67E8F9&area=true&area_color=8B5CF6&hide_border=true" alt="Activity Graph" />
-</div>
-
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=16&duration=1&pause=99999&color=67E8F9&background=09090FFF&center=true&vCenter=true&width=850&height=42&lines=GITHUB+METRICS" alt="GitHub Metrics" />
-</div>
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/SUDOTMOX/SUDOTMOX/main/github-metrics.svg" alt="GitHub Metrics" />
+  <img height="175" src="https://github-readme-streak-stats.herokuapp.com/?user=SUDOTMOX&theme=dark&hide_border=true&background=09090F&ring=8B5CF6&fire=67E8F9&currStreakLabel=C4B5FD" alt="GitHub Streak" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SUDOTMOX&layout=compact&bg_color=09090F&title_color=67E8F9&text_color=D1D5DB&hide_border=true" alt="Top Languages" />
 </div>
