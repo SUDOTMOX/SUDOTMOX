@@ -1,0 +1,44 @@
+<svg width="442" height="180" viewBox="0 0 442 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#111827" />
+      <stop offset="100%" stop-color="#0B0E14" />
+    </linearGradient>
+    <linearGradient id="top" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A5B4FC" />
+      <stop offset="100%" stop-color="#1E293B" />
+    </linearGradient>
+  </defs>
+  <style>
+    .idx { font-family: 'JetBrains Mono', ui-monospace, Consolas, monospace; font-size: 10px; font-weight: 700; fill: #64748B; letter-spacing: 1.5px; }
+    .cat { font-family: 'JetBrains Mono', ui-monospace, Consolas, monospace; font-size: 9.5px; font-weight: 700; fill: #A5B4FC; letter-spacing: 1.2px; }
+    .title { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif; font-size: 18px; font-weight: 700; fill: #F8FAFC; }
+    .desc { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif; font-size: 12.2px; fill: #CBD5E1; }
+    .chip { font-family: 'JetBrains Mono', ui-monospace, Consolas, monospace; font-size: 10px; font-weight: 600; fill: #E2E8F0; }
+    .link { font-family: 'JetBrains Mono', ui-monospace, Consolas, monospace; font-size: 10px; fill: #A5B4FC; }
+  </style>
+  <rect x="0.75" y="0.75" width="440.5" height="178.5" rx="11" fill="url(#bg)" stroke="#1E293B" stroke-width="1.5" />
+  <rect x="18" y="0.75" width="160" height="2.5" rx="1.2" fill="url(#top)" />
+
+  <text x="22" y="27" class="idx">06 · 解析</text>
+  <rect x="272" y="13" width="148" height="20" rx="5" fill="#0B0E14" stroke="#28314C" stroke-width="1" />
+  <text x="346" y="26.5" text-anchor="middle" class="cat">GRAPHS · NLP DATA</text>
+
+  <text x="22" y="57" class="title">B2W Review Graphs</text>
+  <text x="420" y="56" text-anchor="end" class="link">VIEW REPO -&gt;</text>
+
+  <text x="22" y="81" class="desc">Data structures &amp; NLP study building word co-occurrence</text>
+  <text x="22" y="98" class="desc">graphs over e-commerce reviews (B2W dataset) to reveal</text>
+  <text x="22" y="115" class="desc">centrality, communities &amp; patterns in review helpfulness.</text>
+
+  <line x1="22" y1="130" x2="420" y2="130" stroke="#1E293B" stroke-width="1" />
+
+  <g transform="translate(22, 142)">
+    <rect x="0" y="0" width="58" height="22" rx="5" fill="#0B0E14" stroke="#243247" /><text x="29" y="14.5" text-anchor="middle" class="chip">Python</text>
+    <rect x="64" y="0" width="70" height="22" rx="5" fill="#0B0E14" stroke="#243247" /><text x="99" y="14.5" text-anchor="middle" class="chip">NetworkX</text>
+    <rect x="140" y="0" width="58" height="22" rx="5" fill="#0B0E14" stroke="#243247" /><text x="169" y="14.5" text-anchor="middle" class="chip">spaCy</text>
+    <rect x="204" y="0" width="60" height="22" rx="5" fill="#0B0E14" stroke="#243247" /><text x="234" y="14.5" text-anchor="middle" class="chip">pandas</text>
+    <rect x="270" y="0" width="58" height="22" rx="5" fill="#0B0E14" stroke="#243247" /><text x="299" y="14.5" text-anchor="middle" class="chip">SciPy</text>
+    <rect x="334" y="0" width="64" height="22" rx="5" fill="#0B0E14" stroke="#243247" /><text x="366" y="14.5" text-anchor="middle" class="chip">Poetry</text>
+  </g>
+</svg>

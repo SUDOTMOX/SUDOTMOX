@@ -2,21 +2,22 @@
   <img src="./assets/banner-pixel.gif" alt="Sauhan's Profile Banner" width="100%" />
 </div>
 
-<div align="center">
+<p align="center">
   <a href="https://www.instagram.com/sauhan_melo" target="_blank">
-    <img src="https://img.shields.io/badge/INSTAGRAM-09090F?style=for-the-badge&logo=instagram&logoColor=A78BFA" alt="Instagram" />
+    <img src="https://img.shields.io/badge/INSTAGRAM-0B0E14?style=for-the-badge&logo=instagram&logoColor=A5B4FC" alt="Instagram" />
   </a>
   <a href="mailto:sauhanmello20@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-09090F?style=for-the-badge&logo=gmail&logoColor=67E8F9" alt="Email" />
+    <img src="https://img.shields.io/badge/EMAIL-0B0E14?style=for-the-badge&logo=gmail&logoColor=7DD3FC" alt="Email" />
   </a>
   <a href="https://www.linkedin.com/in/sauhan-ferreira-melo" target="_blank">
-    <img src="https://img.shields.io/badge/LINKEDIN-09090F?style=for-the-badge&logo=linkedin&logoColor=A78BFA" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LINKEDIN-0B0E14?style=for-the-badge&logo=linkedin&logoColor=A5B4FC" alt="LinkedIn" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=SUDOTMOX&label=VIEWS&color=8B5CF6&labelColor=09090F&style=for-the-badge" alt="Profile Views" />
-</div>
+  <img src="https://img.shields.io/badge/STATUS-OPEN_TO_INTERNSHIPS-1E293B?style=for-the-badge&labelColor=0B0E14&color=38BDF8" alt="Open to Internships" />
+  <img src="https://komarev.com/ghpvc/?username=SUDOTMOX&label=VIEWS&color=334155&labelColor=0B0E14&style=for-the-badge" alt="Profile Views" />
+</p>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=20&duration=3200&pause=1000&color=67E8F9&background=09090FFF&center=true&vCenter=true&width=850&height=55&lines=SOFTWARE+ENGINEERING+%40+UnB+(FGA%2FFCTE);BACKEND+DEVELOPMENT+%7C+AI+%7C+CLOUD+%7C+AUTOMATION;BUILDING+SCALABLE+REAL-WORLD+SOLUTIONS;OPEN+TO+SOFTWARE+ENGINEERING+INTERNSHIPS" alt="Typing SVG" />
+  <img src="./assets/hero-strip.svg" alt="Profile Tagline" width="100%" />
 </div>
 
 <div align="center">
@@ -24,40 +25,68 @@
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=16&duration=1&pause=99999&color=C4B5FD&background=09090FFF&center=true&vCenter=true&width=850&height=42&lines=TECHNOLOGIES+%26+LANGUAGES" alt="Technologies and Languages" />
+  <img src="./assets/header-projects.svg" alt="Featured Projects" width="100%" />
 </div>
 
-<div align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,java,c,ts,js,nextjs,react,tailwind,html,css,fastapi,postgres,git,github&perline=7&theme=dark" alt="Technologies and Languages" />
+<p align="center">
+  <a href="https://github.com/unb-Sistemas-de-Machine-learning/challenge_1_os_sem_classe" target="_blank">
+    <img src="./assets/proj-medfact.svg" alt="MedFact" width="49.2%" />
   </a>
+  <a href="https://github.com/unb-Sistemas-de-Machine-learning/Challenge2_inimigos_do_prompt" target="_blank">
+    <img src="./assets/proj-ergoai.svg" alt="ErgoAI" width="49.2%" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/unb-mds/2026-1-Squad4-Dito_e_Feito" target="_blank">
+    <img src="./assets/proj-ditoefeito.svg" alt="Dito e Feito" width="49.2%" />
+  </a>
+  <a href="https://github.com/code-silva/COMPILADORES-EQUIPE-03" target="_blank">
+    <img src="./assets/proj-pytojava.svg" alt="PyToJava Compiler" width="49.2%" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/fcte-pi1/2026.1_PI1_Grupo1_Lui" target="_blank">
+    <img src="./assets/proj-lui.svg" alt="Lui Micromouse" width="49.2%" />
+  </a>
+  <a href="https://github.com/Edupizzol/Trabalho_EDA2_2026" target="_blank">
+    <img src="./assets/proj-eda2.svg" alt="B2W Review Graphs" width="49.2%" />
+  </a>
+</p>
+
+<div align="center">
+  <img src="./assets/header-stack.svg" alt="Tech Stack and Tools" width="100%" />
 </div>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/RAG_%26_LLMs-09090F?style=for-the-badge&logo=openai&logoColor=67E8F9" alt="RAG and LLMs" />
-  <img src="https://img.shields.io/badge/MEDIAPIPE_VISION-09090F?style=for-the-badge&logo=google&logoColor=A78BFA" alt="MediaPipe Vision" />
-  <img src="https://img.shields.io/badge/PYDANTIC-09090F?style=for-the-badge&logo=pydantic&logoColor=67E8F9" alt="Pydantic" />
-  <img src="https://img.shields.io/badge/CHROMADB_%2F_QDRANT-09090F?style=for-the-badge&logo=databricks&logoColor=A78BFA" alt="ChromaDB and Qdrant" />
-  <img src="https://img.shields.io/badge/SENTENCE_TRANSFORMERS-09090F?style=for-the-badge&logo=huggingface&logoColor=67E8F9" alt="Sentence Transformers" />
+  <img src="./assets/stack-card.svg" alt="Tech Stack Matrix" width="100%" />
 </div>
 
+<p align="center">
+  <a href="https://skillicons.dev" target="_blank">
+    <img src="https://skillicons.dev/icons?i=py,ts,js,java,cpp,c,react,vite,tailwind,html,css,fastapi,flask,nodejs,postgres,supabase,sqlite,sklearn,docker,githubactions,git,github,cmake,vscode&perline=12&theme=dark" alt="Technology Icons" />
+  </a>
+</p>
+
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=16&duration=1&pause=99999&color=67E8F9&background=09090FFF&center=true&vCenter=true&width=850&height=42&lines=CONTRIBUTIONS" alt="Contributions" />
+  <img src="./assets/header-activity.svg" alt="Contributions and Metrics" width="100%" />
 </div>
 
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SUDOTMOX/SUDOTMOX/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SUDOTMOX/SUDOTMOX/output/github-contribution-grid-snake-dark.svg" />
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/SUDOTMOX/SUDOTMOX/output/github-contribution-grid-snake-dark.svg" />
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/SUDOTMOX/SUDOTMOX/output/github-contribution-grid-snake-dark.svg" width="100%" />
   </picture>
 </div>
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=16&duration=1&pause=99999&color=C4B5FD&background=09090FFF&center=true&vCenter=true&width=850&height=42&lines=GITHUB+STATS+%26+STREAK" alt="GitHub Stats and Streak" />
-</div>
+<p align="center">
+  <img height="158" src="https://github-readme-stats.vercel.app/api?username=SUDOTMOX&show_icons=true&bg_color=0B0E14&title_color=7DD3FC&icon_color=A5B4FC&text_color=CBD5E1&hide_border=true&include_all_commits=true" alt="GitHub Stats" />
+  <img height="158" src="https://github-readme-streak-stats.herokuapp.com/?user=SUDOTMOX&theme=dark&hide_border=true&background=0B0E14&ring=7DD3FC&fire=A5B4FC&currStreakLabel=E2E8F0&sideNums=F1F5F9&currStreakNum=F1F5F9&sideLabels=94A3B8&dates=64748B&stroke=1E293B" alt="GitHub Streak" />
+  <img height="158" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SUDOTMOX&layout=compact&bg_color=0B0E14&title_color=7DD3FC&text_color=CBD5E1&hide_border=true" alt="Top Languages" />
+</p>
 
 <div align="center">
-  <img height="175" src="https://github-readme-streak-stats.herokuapp.com/?user=SUDOTMOX&theme=dark&hide_border=true&background=09090F&ring=8B5CF6&fire=67E8F9&currStreakLabel=C4B5FD" alt="GitHub Streak" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SUDOTMOX&layout=compact&bg_color=09090F&title_color=67E8F9&text_color=D1D5DB&hide_border=true" alt="Top Languages" />
+  <img src="./assets/footer.svg" alt="Footer" width="100%" />
 </div>

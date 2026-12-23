@@ -1,0 +1,62 @@
+<svg width="900" height="58" viewBox="0 0 900 58" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="railGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#A5B4FC" />
+      <stop offset="100%" stop-color="#1E293B" />
+    </linearGradient>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#101622" />
+      <stop offset="50%" stop-color="#0B0E14" />
+      <stop offset="100%" stop-color="#101622" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .tag { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, Consolas, monospace; font-size: 11px; font-weight: 700; fill: #7DD3FC; letter-spacing: 1.5px; }
+    .jp { font-family: 'Segoe UI', 'Yu Gothic UI', 'Meiryo', system-ui, sans-serif; font-size: 11px; fill: #94A3B8; letter-spacing: 1.5px; }
+    .line { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, Consolas, monospace; font-size: 13.5px; font-weight: 600; fill: #F1F5F9; letter-spacing: 0.3px; }
+    .dim { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, Consolas, monospace; font-size: 14px; fill: #7DD3FC; }
+    .l1 { opacity: 1; animation: cycle1 16s ease-in-out infinite; }
+    .l2 { opacity: 0; animation: cycle 16s ease-in-out infinite 4s; }
+    .l3 { opacity: 0; animation: cycle 16s ease-in-out infinite 8s; }
+    .l4 { opacity: 0; animation: cycle 16s ease-in-out infinite 12s; }
+    .cur { fill: #7DD3FC; animation: blink 1s step-end infinite; }
+    @keyframes cycle1 {
+      0% { opacity: 1; transform: translateY(0px); }
+      21% { opacity: 1; transform: translateY(0px); }
+      25% { opacity: 0; transform: translateY(-4px); }
+      96% { opacity: 0; transform: translateY(4px); }
+      100% { opacity: 1; transform: translateY(0px); }
+    }
+    @keyframes cycle {
+      0% { opacity: 0; transform: translateY(4px); }
+      4% { opacity: 1; transform: translateY(0px); }
+      21% { opacity: 1; transform: translateY(0px); }
+      25% { opacity: 0; transform: translateY(-4px); }
+      100% { opacity: 0; }
+    }
+    @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+  </style>
+
+  <rect x="0.75" y="0.75" width="898.5" height="56.5" rx="10" fill="url(#bgGrad)" stroke="#1E293B" stroke-width="1.5" />
+  <rect x="1" y="1" width="4" height="56" rx="2" fill="url(#railGrad)" />
+
+  <!-- Subtle left terminal badge -->
+  <rect x="20" y="16" width="82" height="26" rx="6" fill="#0B0E14" stroke="#243247" stroke-width="1" />
+  <circle cx="32" cy="29" r="3.2" fill="#7DD3FC">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite" />
+  </circle>
+  <text x="42" y="33" class="tag">SYS.OK</text>
+
+  <!-- Animated rotating tagline -->
+  <text x="122" y="34" class="dim">&gt;</text>
+  <g class="l1"><text x="142" y="34" class="line">Software Engineering Student @ UnB (FGA/FCTE) · 5th Semester</text></g>
+  <g class="l2"><text x="142" y="34" class="line">Backend Systems · AI / ML · Hybrid RAG · Computer Vision</text></g>
+  <g class="l3"><text x="142" y="34" class="line">Compilers, Embedded Robotics &amp; Full-Stack Web Engineering</text></g>
+  <g class="l4"><text x="142" y="34" class="line">Seeking Software Engineering / IT Internships — Ready to Build</text></g>
+
+  <!-- Right subtle Japanese & cursor decoration -->
+  <text x="790" y="33" class="jp">雨の夜 · 開発</text>
+  <rect x="872" y="22" width="7" height="14" rx="1" class="cur" />
+</svg>

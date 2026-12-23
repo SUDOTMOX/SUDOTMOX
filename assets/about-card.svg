@@ -1,88 +1,105 @@
-<svg width="900" height="310" viewBox="0 0 900 310" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="900" height="278" viewBox="0 0 900 278" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#8B5CF6">
-        <animate attributeName="stop-color" values="#8B5CF6;#06B6D4;#8B5CF6" dur="6s" repeatCount="indefinite" />
-      </stop>
-      <stop offset="50%" stop-color="#06B6D4">
-        <animate attributeName="stop-color" values="#06B6D4;#EC4899;#06B6D4" dur="6s" repeatCount="indefinite" />
-      </stop>
-      <stop offset="100%" stop-color="#8B5CF6">
-        <animate attributeName="stop-color" values="#8B5CF6;#06B6D4;#8B5CF6" dur="6s" repeatCount="indefinite" />
-      </stop>
+    <linearGradient id="bgAbout" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#101622" />
+      <stop offset="65%" stop-color="#0B0E14" />
+      <stop offset="100%" stop-color="#0E1420" />
     </linearGradient>
-
-    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#C4B5FD" />
-      <stop offset="50%" stop-color="#67E8F9" />
-      <stop offset="100%" stop-color="#A78BFA" />
+    <linearGradient id="accentV" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7DD3FC" />
+      <stop offset="50%" stop-color="#A5B4FC" />
+      <stop offset="100%" stop-color="#334155" />
     </linearGradient>
-
-    <filter id="neonGlow" x="-20%" y="-20%" width="140%" height="140%">
-      <feGaussianBlur stdDeviation="3" result="blur" />
-      <feMerge>
-        <feMergeNode in="blur" />
-        <feMergeNode in="SourceGraphic" />
-      </feMerge>
-    </filter>
+    <linearGradient id="lineFade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7DD3FC" stop-opacity="0.85" />
+      <stop offset="40%" stop-color="#A5B4FC" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#1E293B" stop-opacity="0" />
+    </linearGradient>
   </defs>
 
   <style>
-    .term-bar { font-family: 'JetBrains Mono', 'Fira Code', 'Consolas', monospace; font-size: 12px; fill: #6B7280; letter-spacing: 1px; }
-    .heading { font-family: 'Segoe UI', 'Orbitron', system-ui, sans-serif; font-size: 20px; font-weight: 800; letter-spacing: 4px; fill: url(#titleGrad); }
-    .body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; font-size: 14.5px; fill: #D1D5DB; }
-    .accent { font-weight: 700; fill: #67E8F9; }
-    .accent-p { font-weight: 700; fill: #C4B5FD; }
-    .bullet { font-family: 'Consolas', monospace; font-size: 15px; font-weight: 700; fill: #8B5CF6; }
-    .cursor { fill: #67E8F9; animation: blink 1s step-end infinite; }
-    @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+    .eyebrow { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, Consolas, monospace; font-size: 11px; font-weight: 700; fill: #7DD3FC; letter-spacing: 2px; }
+    .jp-sub { font-family: 'Segoe UI', 'Yu Gothic UI', 'Meiryo', system-ui, sans-serif; font-size: 11.5px; fill: #94A3B8; letter-spacing: 2.5px; }
+    .title { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-size: 20px; font-weight: 700; fill: #F1F5F9; letter-spacing: 0.4px; }
+    .body { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-size: 14px; fill: #CBD5E1; }
+    .hl { font-weight: 600; fill: #7DD3FC; }
+    .hl2 { font-weight: 600; fill: #A5B4FC; }
+    .meta-k { font-family: 'JetBrains Mono', ui-monospace, Consolas, monospace; font-size: 10px; font-weight: 700; fill: #64748B; letter-spacing: 1.4px; }
+    .meta-v { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif; font-size: 13px; font-weight: 600; fill: #E2E8F0; }
+    .watermark { font-family: 'Yu Gothic UI', 'Meiryo', 'Hiragino Sans', sans-serif; font-size: 138px; font-weight: 700; fill: #A5B4FC; opacity: 0.035; }
+    .rain { fill: #7DD3FC; }
   </style>
 
-  <!-- Solid Pitch-Black Card Background with Animated Neon Border -->
-  <rect x="2" y="2" width="896" height="306" rx="14" fill="#09090F" stroke="url(#borderGrad)" stroke-width="2" />
+  <!-- Main Card -->
+  <rect x="0.75" y="0.75" width="898.5" height="276.5" rx="12" fill="url(#bgAbout)" stroke="#1E293B" stroke-width="1.5" />
 
-  <!-- Terminal Header Bar -->
-  <path d="M2 16 C2 8 8 2 16 2 L884 2 C892 2 898 8 898 16 L898 38 L2 38 Z" fill="#11111B" />
-  <line x1="2" y1="38" x2="898" y2="38" stroke="#1F1F2E" stroke-width="1" />
-  <circle cx="24" cy="20" r="5" fill="#EF4444" opacity="0.85" />
-  <circle cx="42" cy="20" r="5" fill="#F59E0B" opacity="0.85" />
-  <circle cx="60" cy="20" r="5" fill="#10B981" opacity="0.85" />
-  <text x="82" y="24" class="term-bar">sauhan@unb-fga:~/profile — about.md</text>
+  <!-- Subtle Kanji Watermark -->
+  <text x="615" y="185" class="watermark">開発</text>
 
-  <!-- Glowing Section Title -->
-  <text x="30" y="76" class="heading" filter="url(#neonGlow)">ABOUT ME</text>
-  <line x1="30" y1="88" x2="210" y2="88" stroke="url(#borderGrad)" stroke-width="2" opacity="0.8" />
+  <!-- Subtle animated pixel-rain motif on right (matches banner-pixel.gif) -->
+  <g opacity="0.28">
+    <rect x="772" y="-12" width="2" height="14" rx="1" class="rain">
+      <animate attributeName="y" values="-20;290" dur="3.4s" repeatCount="indefinite" />
+    </rect>
+    <rect x="802" y="-12" width="2" height="18" rx="1" fill="#A5B4FC">
+      <animate attributeName="y" values="-40;290" dur="2.9s" repeatCount="indefinite" />
+    </rect>
+    <rect x="828" y="-12" width="2" height="11" rx="1" class="rain">
+      <animate attributeName="y" values="-10;290" dur="4.1s" repeatCount="indefinite" />
+    </rect>
+    <rect x="854" y="-12" width="2" height="16" rx="1" class="rain">
+      <animate attributeName="y" values="-60;290" dur="3.2s" repeatCount="indefinite" />
+    </rect>
+    <rect x="876" y="-12" width="2" height="12" rx="1" fill="#A5B4FC">
+      <animate attributeName="y" values="-30;290" dur="3.8s" repeatCount="indefinite" />
+    </rect>
+  </g>
 
-  <!-- Bullet 1 -->
-  <text x="30" y="122" class="bullet">&gt;</text>
-  <text x="50" y="122" class="body">
-    <tspan class="accent">Sauhan Ferreira Melo</tspan> — Software Engineering student at the
-    <tspan class="accent-p">University of Brasília (UnB — FGA/FCTE)</tspan>,
+  <!-- Left glowing rail -->
+  <rect x="0.75" y="20" width="3.5" height="238" rx="2" fill="url(#accentV)" />
+
+  <!-- Eyebrow Header -->
+  <text x="32" y="34" class="eyebrow">01  //  ABOUT ME</text>
+  <text x="180" y="34" class="jp-sub">·  自己紹介</text>
+  <text x="866" y="34" text-anchor="end" class="jp-sub" font-size="10">SUDOTMOX.DEV</text>
+
+  <!-- Name / Headline -->
+  <text x="32" y="64" class="title">Sauhan Ferreira Melo</text>
+  <line x1="32" y1="76" x2="866" y2="76" stroke="url(#lineFade)" stroke-width="1" />
+
+  <!-- Bio Copy -->
+  <text x="32" y="106" class="body">
+    Software Engineering student at the <tspan class="hl">University of Brasília (UnB — FGA/FCTE)</tspan>, currently in the
+    <tspan class="hl2">5th semester</tspan>.
   </text>
-  <text x="50" y="142" class="body">currently in the 5th semester (expected graduation: Feb 2029).</text>
-
-  <!-- Bullet 2 -->
-  <text x="30" y="174" class="bullet">&gt;</text>
-  <text x="50" y="174" class="body">
-    Focused on <tspan class="accent">Backend Development</tspan>, <tspan class="accent-p">Artificial Intelligence</tspan>,
-    <tspan class="accent">Databases</tspan>, <tspan class="accent-p">Cloud Computing</tspan>, and <tspan class="accent">Automation</tspan>.
+  <text x="32" y="128" class="body">
+    I build end-to-end academic and applied software spanning <tspan class="hl">backend architecture</tspan>,
+    <tspan class="hl2">applied AI / RAG</tspan>,
+  </text>
+  <text x="32" y="150" class="body">
+    <tspan class="hl">computer vision</tspan>, <tspan class="hl2">compilers</tspan>, and <tspan class="hl">embedded robotics</tspan> — from requirements and prototyping to tested deploys.
+  </text>
+  <text x="32" y="178" class="body">
+    Focused on clean engineering, databases, cloud workflows, and automation. Currently open to
+    <tspan class="hl">Software Engineering / IT internships</tspan>.
   </text>
 
-  <!-- Bullet 3 -->
-  <text x="30" y="206" class="bullet">&gt;</text>
-  <text x="50" y="206" class="body">
-    Key projects: <tspan class="accent-p">MedFact</tspan> (ML, RAG &amp; LLMs for health fact-checking),
-    <tspan class="accent">Dito e Feito</tspan> (Python, React &amp; PostgreSQL),
-  </text>
-  <text x="50" y="226" class="body">and real-time <tspan class="accent-p">Computer Vision + Hybrid RAG</tspan> systems (Next.js, TypeScript, MediaPipe, FastAPI &amp; Vector DBs).</text>
+  <!-- Divider above metadata dock -->
+  <line x1="32" y1="202" x2="866" y2="202" stroke="#1E293B" stroke-width="1" />
 
-  <!-- Bullet 4 -->
-  <text x="30" y="258" class="bullet">&gt;</text>
-  <text x="50" y="258" class="body">
-    Currently seeking a <tspan class="accent">Software Engineering / IT Internship</tspan> to build impactful real-world systems.
-  </text>
+  <!-- Bottom 3-column metadata dock -->
+  <rect x="32" y="216" width="266" height="44" rx="8" fill="#0B0E14" stroke="#1E293B" stroke-width="1" />
+  <text x="48" y="234" class="meta-k">EDUCATION</text>
+  <text x="48" y="251" class="meta-v">UnB Software Eng. · Exp. Feb 2029</text>
 
-  <!-- Blinking Terminal Prompt at Bottom -->
-  <text x="30" y="290" class="term-bar" fill="#8B5CF6">$ status --ready-to-code</text>
-  <rect x="218" y="279" width="8" height="13" class="cursor" />
+  <rect x="314" y="216" width="272" height="44" rx="8" fill="#0B0E14" stroke="#1E293B" stroke-width="1" />
+  <text x="330" y="234" class="meta-k">PRIMARY FOCUS</text>
+  <text x="330" y="251" class="meta-v">Backend · AI / ML · RAG · Systems</text>
+
+  <rect x="602" y="216" width="264" height="44" rx="8" fill="#0B0E14" stroke="#1E293B" stroke-width="1" />
+  <text x="618" y="234" class="meta-k">LOCATION &amp; STATUS</text>
+  <circle cx="621" cy="246.5" r="3.2" fill="#7DD3FC">
+    <animate attributeName="opacity" values="1;0.4;1" dur="2.2s" repeatCount="indefinite" />
+  </circle>
+  <text x="633" y="251" class="meta-v">Brasília, BR · Open to Internships</text>
 </svg>
